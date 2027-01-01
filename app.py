@@ -8,7 +8,7 @@ def home():
 
     return render_template('style.css') #тут основы html и css
 
-    return render_template('') #тут основы html и css
+    return render_template('index-about.html') #тут основы html и css
 
 if __name__ == '__main__':
     app.run(debug=True)
